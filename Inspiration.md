@@ -10,3 +10,5 @@ http://www.pavelhuza.com/
  - everything you want is right in front of you
 * link to portfolio under short about me sentence
  
+
+(My home page: Emmanuelle Esters, I'm a college student majoring in Computer Science with a passion for visual art.)
