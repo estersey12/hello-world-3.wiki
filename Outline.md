@@ -21,6 +21,8 @@ Design
 * purple with gold accents and white lettering
 * My home page: Emmanuelle Esters, I'm an Arkansas based college student majoring in Computer Science, with a passion for visual art. 
 * Nav: Art Portfolio, Coding Portfolio, Blog, About, Contact
+* link to portfolio under short about me sentence
+* logo in top left corner
 
 Who am I? What do I do? What do I want to showcase? Where do I want to go next? Whats my thought process and approach?
 
