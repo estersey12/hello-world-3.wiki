@@ -6,7 +6,7 @@ Ultimate Goal
 What am I going to focus on with this project?
 * Professional
 * Personal
-* Learning journey
+* Learning journey/ obstacles
 * Samples
 * Goals and Progress
 * Art, coding, both?
@@ -30,6 +30,7 @@ Pages
 
 Tips
 * engage
+* describe obstacles
 * simple and consistent nav 
 * tell the story of who you are
 * About page 
