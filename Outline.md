@@ -11,6 +11,8 @@ What am I going to focus on with this project?
 * Goals and Progress
 * Art, coding, both?
 * my about me page?
+* Sites and resources that I have found useful
+* Things I want to remember or try again
 
 What will this project look like?
 * Art and coding portfolio website
