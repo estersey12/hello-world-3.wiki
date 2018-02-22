@@ -17,6 +17,9 @@ What am I going to focus on with this project?
 What will this project look like?
 * Art and coding portfolio website
 
+Design
+* purple with gold accents and white lettering
+
 Who am I? What do I do? What do I want to showcase? Where do I want to go next? Whats my thought process and approach?
 
 Steps
@@ -39,4 +42,3 @@ Tips
 - Describe your achievements. Mention details that demonstrate your connection to the creative world. For example, if you’ve been mentioned in the press or have won an awards, do include them.
 - Let people know where you’re from. This information is always interesting to visitors, and some clients prefer to work with people nearby or in the same area.
 - Round your story out with some personal trivia. Say something about your hobbies, taste of music, or anything that describes you as a person.
-
