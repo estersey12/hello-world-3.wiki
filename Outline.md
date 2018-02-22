@@ -23,6 +23,7 @@ Design
 * Nav: Art Portfolio, Coding Portfolio, Blog, About, Contact
 * link to portfolio under short about me sentence
 * logo in top left corner
+* about me: simple and short with a personal touch (personal pictures?)
 
 Who am I? What do I do? What do I want to showcase? Where do I want to go next? Whats my thought process and approach?
 
