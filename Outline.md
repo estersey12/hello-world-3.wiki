@@ -1,5 +1,8 @@
 `# Welcome to the hello-world-3 wiki!`
 
+Ultimate Goal
+* To create a unique online presence that represents my personality and displays my work in detail
+
 What am I going to focus on with this project?
 * Professional
 * Personal
@@ -17,4 +20,3 @@ Who am I? What do I do? What do I want to showcase? Where do I want to go next? 
 Steps
 1. create outline and style for page
 2. create a layout that will be conducive to growth 
-
