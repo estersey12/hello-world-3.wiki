@@ -19,8 +19,9 @@ What will this project look like?
 
 Design
 * purple with gold accents and white lettering
+* Font headlines: Brandon Grotesque, font body copy: FF Meta Serif Web Pro. (Both fonts are served up via Typekit.)
 * My home page: Emmanuelle Esters, I'm an Arkansas based college student majoring in Computer Science, with a passion for visual art. 
-* Nav: Art Portfolio, Coding Portfolio, Blog, About, Contact
+* Nav: Art Portfolio, Coding Portfolio, Blog, About, Contact (Scroll up design - good for phones)
 * link to portfolio under short about me sentence
 * logo in top left corner
 * about me: simple and short with a personal touch (personal pictures?)
