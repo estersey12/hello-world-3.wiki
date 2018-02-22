@@ -22,3 +22,13 @@ Who am I? What do I do? What do I want to showcase? Where do I want to go next? 
 Steps
 1. create outline and style for page
 2. create a layout that will be conducive to growth 
+
+Pages
+* About Me
+* Work
+* Contact
+
+Tips
+* engage
+* simple and consistent nav 
+
