@@ -11,4 +11,4 @@ http://www.pavelhuza.com/
 * link to portfolio under short about me sentence
  
 
-(My home page: Emmanuelle Esters, I'm a college student majoring in Computer Science with a passion for visual art.)
+(My home page: Emmanuelle Esters, I'm an Arkansas based college student majoring in Computer Science, with a passion for visual art.)
