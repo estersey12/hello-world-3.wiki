@@ -31,4 +31,11 @@ Pages
 Tips
 * engage
 * simple and consistent nav 
+* tell the story of who you are
+* About page 
+- Share a point of view.Share the backstory of how you developed your point of view, too.
+- Express your current level of expertise. You should include your skill level, passions, interests, as well as what you wish to improve and learn in the near future.
+- Describe your achievements. Mention details that demonstrate your connection to the creative world. For example, if you’ve been mentioned in the press or have won an awards, do include them.
+- Let people know where you’re from. This information is always interesting to visitors, and some clients prefer to work with people nearby or in the same area.
+- Round your story out with some personal trivia. Say something about your hobbies, taste of music, or anything that describes you as a person.
 
