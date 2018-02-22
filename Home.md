@@ -1,15 +1,20 @@
 `# Welcome to the hello-world-3 wiki!`
 
-What should I write about in my about me page?
-
-What languages should I learn?
-
-What programming goals do I have?
+What am I going to focus on with this project?
+* Professional
+* Personal
+* Learning journey
+* Samples
+* Goals and Progress
+* Art, coding, both?
+* my about me page?
 
 What will this project look like?
-* Website?
-* Diary, Blog, or Portfolio Format? Combo of all three?
+* Art and coding portfolio website
 
-Who am I? What do I do? What do I want to showcase? 
+Who am I? What do I do? What do I want to showcase? Where do I want to go next? Whats my thought process and approach?
 
+Steps
+1. create outline and style for page
+2. create a layout that will be conducive to growth 
 
