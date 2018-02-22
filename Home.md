@@ -10,4 +10,6 @@ What will this project look like?
 * Website?
 * Diary, Blog, or Portfolio Format? Combo of all three?
 
+Who am I? What do I do? What do I want to showcase? 
+
 
