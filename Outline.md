@@ -2,22 +2,23 @@
 
 Ultimate Goal
 * To create a unique online presence that represents my personality and displays my work in detail
-
-What am I going to focus on with this project?
-* Professional
-* Personal
-* Learning journey/ obstacles
-* Samples
-* Goals and Progress
-* Art, coding, both?
-* my about me page?
-* Sites and resources that I have found useful
-* Things I want to remember or try again
+* Who am I? What do I do? What do I want to showcase? Where do I want to go next? Whats my thought process and approach?
 
 What will this project look like?
 * Art and coding portfolio website
 
-Design
+What am I going to focus on with this project?
+* Professional
+ - both art and coding
+* Personal (Blog)
+- Learning journey/ obstacles
+- Goals and Progress
+- Sites and resources that I have found useful
+- Things I want to remember or try again
+* Samples of work
+* about me page?
+
+Design Elements
 * purple with gold accents and white lettering
 * Font headlines: Brandon Grotesque, font body copy: FF Meta Serif Web Pro. (Both fonts are served up via Typekit.)
 * My home page: Emmanuelle Esters, I'm an Arkansas based college student majoring in Computer Science, with a passion for visual art. 
@@ -26,15 +27,15 @@ Design
 * logo in top left corner
 * about me: simple and short with a personal touch (personal pictures?)
 
-Who am I? What do I do? What do I want to showcase? Where do I want to go next? Whats my thought process and approach?
-
 Steps
 1. create outline and style for page
 2. create a layout that will be conducive to growth 
 
 Pages
 * About Me
-* Work
+* Art Portfolio
+* Coding Portfolio
+* Blog
 * Contact
 
 Tips
@@ -50,4 +51,4 @@ Tips
 - Round your story out with some personal trivia. Say something about your hobbies, taste of music, or anything that describes you as a person.
 
 Next after portfolio site:
-* update instagram and Facebook
+* update instagram, Facebook, linked
